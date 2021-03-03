@@ -1,4 +1,6 @@
 ### 현재 버전
+![image](https://user-images.githubusercontent.com/34386511/109819534-80df4380-7c77-11eb-8b1d-792c65639d30.png)
+
 **변경 이유**
 - 관계를 맺고 있는 데이터 구조가 복잡하고 이로 인해 쿼리문이 복잡해진다.
 - 자주 변경될 수 있다.
@@ -18,8 +20,6 @@
 **주요 변경 사항**
 - user와 account는 다대다 관계이므로 연관 테이블로 구현
 - transaction과 account는 1:N 관계이므로 외래키 필드 추가
-
-![image](https://user-images.githubusercontent.com/34386511/109819534-80df4380-7c77-11eb-8b1d-792c65639d30.png)
 
 
 ### 이전 버전
